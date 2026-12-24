@@ -76,6 +76,7 @@ Deployment templates: [Kubernetes training job](infrastructure/kubernetes/README
 | Sample | Demonstrates |
 |---|---|
 | [WebDataset Streaming PyTorch Training](https://github.com/backblaze-b2-samples/webdataset-streaming-pytorch-training) | Manifested shards streamed from B2 into distributed PyTorch training |
+| [LitData Small File Packing](https://github.com/backblaze-b2-samples/litdata-small-file-packing) | Many small files packed into LitData chunks on B2, then streamed into PyTorch with a bounded local cache |
 | [B2 AI and data notebooks](https://github.com/backblaze-b2-samples/notebooks) | Ray Train and Tune checkpoints, PyTorch image classification, and lakeFS dataset versioning |
 | [Unsloth LoRA Checkpoint Versioning](https://github.com/backblaze-b2-samples/unsloth-lora-checkpoint-versioning) | Fine-tuning checkpoints and experiment tracking on B2 |
 | [lakeFS on B2 Quickstart](https://github.com/backblaze-b2-samples/lakefs-on-b2-quickstart) | Versioned data lake with B2 as the lakeFS blockstore |
